@@ -1,6 +1,4 @@
-/* =========================================
-   JAPANESE PAGE
-========================================= */
+/* jp page */
 
 html[lang="ja"] {
 
@@ -13,9 +11,7 @@ html[lang="ja"] {
 }
 
 
-/* =========================================
-   GLOBAL
-========================================= */
+/* global */
 
 * {
     margin: 0;
@@ -39,9 +35,7 @@ a {
 }
 
 
-/* =========================================
-   NAVIGATION
-========================================= */
+/* navi */
 
 .navbar {
     height: 92px;
@@ -93,9 +87,7 @@ a {
 }
 
 
-/* =========================================
-   MENU BUTTON
-========================================= */
+/* menu button */
 
 .menu-button {
     margin-left: auto;
@@ -129,9 +121,7 @@ a {
 }
 
 
-/* =========================================
-   HERO
-========================================= */
+/* hero */
 
 .hero {
     min-height: calc(100vh - 92px);
@@ -147,9 +137,7 @@ a {
 }
 
 
-/* =========================================
-   HERO CONTENT
-========================================= */
+/* hero content */
 
 .hero-content {
     text-align: center;
@@ -181,9 +169,7 @@ a {
 }
 
 
-/* =========================================
-   AND
-========================================= */
+/* and letter */
 
 .and-container {
     display: flex;
@@ -215,9 +201,7 @@ a {
 }
 
 
-/* =========================================
-   DATE
-========================================= */
+/* date*/
 
 .date {
     display: flex;
@@ -256,9 +240,7 @@ a {
 }
 
 
-/* =========================================
-   DIVIDER
-========================================= */
+/* divider (line)*/
 
 .gold-divider {
     display: flex;
@@ -290,47 +272,61 @@ a {
     font-size: 13px;
 }
 
-
 /* =========================================
-   FLOWER DECORATIONS
+   BOTANICAL FLOWER IMAGE
 ========================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
 
 .flower {
     position: absolute;
-
-    color: #111111;
-
-    font-family: Georgia, serif;
-
-    z-index: 2;
-
-    opacity: 0.9;
-
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+    z-index: 1;
     pointer-events: none;
 }
 
-.flower-left {
-    left: -70px;
-    bottom: 90px;
-
-    font-size: 300px;
-
-    transform: rotate(-25deg);
-}
+/* TOP RIGHT */
 
 .flower-right {
-    right: -70px;
-    top: -80px;
-
-    font-size: 300px;
-
-    transform: rotate(30deg);
+    top: -40px;
+    right: -10px;
+    transform: rotate(220deg);
 }
 
+/* BOTTOM LEFT */
 
-/* =========================================
-   VENUE
-========================================= */
+.flower-left {
+    bottom: 95px;
+    left: -17px;
+    transform: rotate(35deg);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .flower {
+        width: 105px;
+    }
+
+    .flower-right {
+        top: 20px;
+        right: -15px;
+    }
+
+    .flower-left {
+        bottom: 20px;
+        left: -15px;
+    }
+
+}
+
+/* venue*/
 
 .venue {
     margin-top: auto;
@@ -380,9 +376,7 @@ a {
 
 
 
-/* =========================================
-   CONTENT SECTIONS
-========================================= */
+/* content section */
 
 .content-section {
     min-height: 550px;
@@ -440,9 +434,7 @@ a {
 }
 
 
-/* =========================================
-   TEXT BUTTON
-========================================= */
+/* text button */
 
 .text-button {
     margin-top: 35px;
@@ -469,9 +461,7 @@ a {
 }
 
 
-/* =========================================
-   FOOTER
-========================================= */
+/* footer*/
 
 footer {
     background: #0D0D0D;
@@ -502,9 +492,7 @@ footer span {
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* cp*/
 
 @media (max-width: 800px) {
 
@@ -600,18 +588,14 @@ footer span {
     }
 }
 
-/* =========================================
-   ENTOURAGE PAGE
-========================================= */
+/* entouraga page */
 
 .entourage-intro {
     min-height: 430px;
 }
 
 
-/* =========================================
-   ENTOURAGE SECTIONS
-========================================= */
+/* entourage section */
 
 .entourage-list-section {
 
@@ -624,9 +608,7 @@ footer span {
 }
 
 
-/* =========================================
-   DARK SECTION
-========================================= */
+/* dark section */
 
 .dark-entourage {
 
@@ -637,9 +619,7 @@ footer span {
 }
 
 
-/* =========================================
-   SECTION HEADING
-========================================= */
+/* section heading*/
 
 .entourage-heading {
 
@@ -680,9 +660,7 @@ footer span {
 }
 
 
-/* =========================================
-   PRINCIPAL SPONSORS
-========================================= */
+/* principal sposnor */
 
 .sponsors-list {
 
@@ -742,9 +720,7 @@ footer span {
 }
 
 
-/* =========================================
-   GROOMSMEN / BRIDESMAIDS
-========================================= */
+/* abay */
 
 .party-grid {
 
@@ -804,9 +780,7 @@ footer span {
 }
 
 
-/* =========================================
-   FLOWER GIRL / BOY
-========================================= */
+/* flower girl/boy*/
 
 .single-list {
 
@@ -836,9 +810,7 @@ footer span {
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* cp */
 
 @media (max-width: 700px) {
 
@@ -915,18 +887,14 @@ footer span {
 
 }
 
-/* =========================================
-   DETAILS PAGE
-========================================= */
+/* details page */
 
 .details-intro {
     min-height: 430px;
 }
 
 
-/* =========================================
-   DETAILS SECTIONS
-========================================= */
+/*details section */
 
 .details-section {
 
@@ -939,9 +907,7 @@ footer span {
 }
 
 
-/* =========================================
-   DARK DETAILS SECTION
-========================================= */
+/* dark details section */
 
 .dark-details {
 
@@ -952,9 +918,7 @@ footer span {
 }
 
 
-/* =========================================
-   DETAILS HEADING
-========================================= */
+/* details heading */
 
 .details-heading {
 
@@ -995,9 +959,7 @@ footer span {
 }
 
 
-/* =========================================
-   WEDDING DETAILS GRID
-========================================= */
+/* details grid */
 
 .details-grid {
 
@@ -1070,9 +1032,7 @@ footer span {
 }
 
 
-/* =========================================
-   VENUE
-========================================= */
+/* venue */
 
 .venue-details {
 
@@ -1133,9 +1093,7 @@ footer span {
 }
 
 
-/* =========================================
-   MAP BUTTON
-========================================= */
+/* map button */
 
 .map-button {
 
@@ -1167,14 +1125,10 @@ footer span {
 }
 
 
-/* =========================================
-   DRESS CODE
-========================================= */
+/* dress code*/
 
 
-/* =========================================
-   DRESS CODE COLUMNS
-========================================= */
+/* dress code colums*/
 
 .dress-columns {
 
@@ -1242,9 +1196,7 @@ footer span {
 }
 
 
-/* =========================================
-   FINAL REMINDER
-========================================= */
+/* final reminder text */
 
 .details-reminder {
 
@@ -1285,9 +1237,7 @@ footer span {
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* cp */
 
 @media (max-width: 700px) {
 
@@ -1380,9 +1330,7 @@ footer span {
 
 }
 
-/* =========================================
-   TROPICAL DRESS CODE
-========================================= */
+/* dress code */
 
 .dress-code-section {
     background: #FFF9ED;
@@ -1442,9 +1390,7 @@ footer span {
 }
 
 
-/* =========================================
-   DRESS CODE IMAGE
-========================================= */
+/* dress code image */
 
 .dress-image {
 
@@ -1482,9 +1428,7 @@ footer span {
 
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/*  cp */
 
 @media (max-width: 700px) {
 
@@ -1524,18 +1468,14 @@ footer span {
 
 }
 
-/* =========================================
-   GALLERY PAGE
-========================================= */
+/* gallery page */
 
 .gallery-intro {
     min-height: 430px;
 }
 
 
-/* =========================================
-   GALLERY SECTION
-========================================= */
+/* gallery section */
 
 .gallery-section {
 
@@ -1546,9 +1486,7 @@ footer span {
 }
 
 
-/* =========================================
-   FEATURED PHOTO
-========================================= */
+/* featured photo */
 
 .gallery-feature {
 
@@ -1591,9 +1529,7 @@ footer span {
 }
 
 
-/* =========================================
-   FEATURE IMAGE
-========================================= */
+/* featured image */
 
 .gallery-feature .gallery-item {
 
@@ -1613,9 +1549,7 @@ footer span {
 }
 
 
-/* =========================================
-   GALLERY GRID
-========================================= */
+/* gallery grid*/
 
 .gallery-grid {
 
@@ -1658,9 +1592,7 @@ footer span {
 }
 
 
-/* =========================================
-   GALLERY CAPTION
-========================================= */
+/* gallery caption */
 
 .gallery-caption {
 
@@ -1699,9 +1631,7 @@ footer span {
 }
 
 
-/* =========================================
-   FINAL MESSAGE
-========================================= */
+/* final message */
 
 .gallery-message {
 
@@ -1744,9 +1674,7 @@ footer span {
 }
 
 
-/* =========================================
-   LIGHTBOX
-========================================= */
+/* lightbox */
 
 .lightbox-overlay {
 
@@ -1822,9 +1750,7 @@ footer span {
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* cp */
 
 @media (max-width: 700px) {
 
@@ -1915,9 +1841,7 @@ footer span {
 
 }
 
-/* =========================================
-   JAPANESE INVITATION
-========================================= */
+/* jp invitation */
 
 .japanese-section {
 
@@ -2004,9 +1928,7 @@ footer span {
 }
 
 
-/* =========================================
-   JAPANESE SECTION MOBILE
-========================================= */
+/* jp invitation cp */
 
 @media (max-width: 700px) {
 
@@ -2041,9 +1963,7 @@ footer span {
 
 }
 
-/* =========================================
-   LANGUAGE SWITCH
-========================================= */
+/* language switch */
 
 .language-switch-section {
 
@@ -2130,9 +2050,7 @@ footer span {
 }
 
 
-/* =========================================
-   MOBILE
-========================================= */
+/* cp */
 
 @media (max-width: 700px) {
 
@@ -2158,4 +2076,553 @@ footer span {
 
     }
 
+}
+
+
+/* =========================================
+   MOBILE NAVIGATION - ALWAYS VISIBLE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 65px;
+
+        display: flex;
+        align-items: center;
+
+        padding: 0 15px;
+
+        background: #0D0D0D;
+        z-index: 9999;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        scrollbar-width: none;
+    }
+
+    .navbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex !important;
+
+        flex-direction: row;
+        align-items: center;
+
+        justify-content: flex-start;
+
+        flex-wrap: nowrap;
+
+        width: max-content;
+        min-width: max-content;
+
+        gap: 22px;
+
+        padding: 0 5px;
+    }
+
+    .nav-links a {
+        display: inline-block;
+
+        white-space: nowrap;
+
+        font-size: 10px;
+        letter-spacing: 1.5px;
+
+        color: #FFF9ED;
+    }
+
+    .nav-links a.active::after {
+        bottom: -10px;
+    }
+
+}
+
+/* new, alisin na lang kung mali */ 
+
+
+/* =========================================
+   RESPONSIVE ENTOURAGE - MOBILE & TABLET
+========================================= */
+
+/* Keep sponsors and wedding party in 2 columns */
+
+.sponsors-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 35px;
+    row-gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.party-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 35px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.party-column {
+    min-width: 0;
+    width: 100%;
+}
+
+.party-column ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.party-column li {
+    overflow-wrap: break-word;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .sponsors-list,
+    .party-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .sponsors-list,
+    .party-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 15px;
+        row-gap: 15px;
+        padding: 0 5px;
+    }
+
+    .sponsor-group {
+        min-width: 0;
+        padding: 12px 3px;
+        text-align: center;
+    }
+
+    .sponsor-title {
+        font-size: 11px;
+    }
+
+    .sponsor-name {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .party-column h4 {
+        font-size: 13px;
+        letter-spacing: 2px;
+        text-align: center;
+    }
+
+    .party-column li {
+        font-size: 11px;
+        padding: 10px 2px;
+        text-align: center;
+    }
+
+    .entourage-heading h3 {
+        font-size: 16px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 360px) {
+
+    .sponsors-list,
+    .party-grid {
+        column-gap: 8px;
+    }
+
+    .sponsor-name {
+        font-size: 11px;
+    }
+
+    .party-column li {
+        font-size: 10px;
+    }
+
+}
+
+/* dress code new */ 
+
+
+/* =========================================
+   LUXURY WEDDING DRESS CODE
+========================================= */
+
+.dress-code-section {
+    padding: 100px 25px 120px;
+    background-color: #fffaf0;
+}
+
+.dress-code {
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Decorative symbol */
+
+.dress-symbol {
+    color: #b99b5b;
+    font-size: 30px;
+    margin: 35px 0 20px;
+}
+
+/* Main introduction */
+
+.dress-label {
+    color: #b49a63;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.dress-code > h4 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #211d18;
+    margin-bottom: 22px;
+}
+
+.dress-description {
+    max-width: 650px;
+    margin: 0 auto;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 2;
+    color: #62594e;
+}
+
+/* Category sections */
+
+.guest-dress-category {
+    max-width: 900px;
+    margin: 90px auto 0;
+    padding: 55px 30px;
+    border-top: 1px solid #dfd1ae;
+    text-align: center;
+}
+
+/* Category headings */
+
+.guest-dress-category h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #30271c;
+    margin-bottom: 22px;
+}
+
+/* Decorative line below heading */
+
+.guest-dress-category h3::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 1px;
+    background: #b99b5b;
+    margin: 20px auto 0;
+}
+
+/* Category descriptions */
+
+.guest-dress-category p {
+    max-width: 680px;
+    margin: 15px auto;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: 0.3px;
+    color: #665d52;
+}
+
+/* Dress code images */
+
+.guest-dress-category .dress-image {
+    max-width: 820px;
+    width: 100%;
+    margin: 45px auto 0;
+    padding: 12px;
+    background: #fffdf8;
+    border: 1px solid #e5dac1;
+    box-sizing: border-box;
+}
+
+.guest-dress-category .dress-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Final message */
+
+.dress-code-note {
+    max-width: 680px;
+    margin: 75px auto 0;
+    padding: 35px 25px;
+    border-top: 1px solid #dfd1ae;
+    border-bottom: 1px solid #dfd1ae;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 2.2;
+    letter-spacing: 0.4px;
+    color: #897448;
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .dress-code-section {
+        padding: 75px 18px 85px;
+    }
+
+    .dress-code > h4 {
+        font-size: 29px;
+    }
+
+    .dress-description {
+        font-size: 14px;
+    }
+
+    .guest-dress-category {
+        margin-top: 55px;
+        padding: 40px 8px;
+    }
+
+    .guest-dress-category h3 {
+        font-size: 23px;
+        letter-spacing: 2px;
+    }
+
+    .guest-dress-category p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .guest-dress-category .dress-image {
+        margin-top: 30px;
+        padding: 7px;
+    }
+
+    .dress-code-note {
+        margin-top: 50px;
+        padding: 25px 15px;
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================
+   NAVIGATION (all screen sizes)
+========================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 92px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    background: #0D0D0D;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+.navbar::-webkit-scrollbar {
+    display: none;
+}
+
+.nav-links {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    flex-shrink: 0;
+    width: max-content;
+    margin: 0 auto;   /* centers links, still allows swiping */
+    padding: 0 16px;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.menu-button {
+    display: none;    /* not needed, links are always shown */
+}
+
+/* tablet and phone */
+@media (max-width: 800px) {
+    .navbar {
+        height: 65px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .nav-links a.active::after {
+        bottom: -10px;
+    }
+}
+
+/* =========================================
+   BACKGROUND MUSIC BUTTON
+========================================= */
+
+.music-toggle {
+
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    z-index: 10000;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 20px;
+
+    background: #0D0D0D;
+
+    color: #C6A15B;
+
+    border: 1px solid #C6A15B;
+
+    font-family: Georgia, serif;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.music-toggle:hover {
+
+    background: #C6A15B;
+
+    color: #0D0D0D;
+
+}
+
+.music-toggle.playing {
+
+    background: #0D0D0D;
+
+    color: #C6A15B;
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .music-toggle {
+
+        bottom: 18px;
+        right: 15px;
+
+        padding: 11px 15px;
+
+        font-size: 10px;
+
+    }
+
+}
+
+/* BACKGROUND MUSIC BUTTON */
+
+.music-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 10000;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 20px;
+
+    background: #0D0D0D;
+    color: #C6A15B;
+
+    border: 1px solid #C6A15B;
+
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.music-toggle:hover {
+    background: #C6A15B;
+    color: #0D0D0D;
+}
+
+.music-toggle.playing {
+    background: #0D0D0D;
+    color: #C6A15B;
+}
+
+@media (max-width: 600px) {
+    .music-toggle {
+        bottom: 18px;
+        right: 15px;
+        padding: 11px 15px;
+        font-size: 10px;
+    }
 }
